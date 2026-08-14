@@ -1,16 +1,16 @@
-# sandbox
+# Sandbox
 
-Personal playground for experiments, snippets, and quick ideas.
-
-## Contents
-
-- `notes/` — scratch notes and learnings
-- `scripts/` — small utility scripts (mostly Bash/Go)
+A scratchpad for experiments, quick tests, and throwaway snippets.
 
 ## Usage
 
-Nothing here is production-ready. Use at your own risk.
+Feel free to drop in any small scripts or notes. Nothing here is meant for production.
+
+## Structure
+
+- `scripts/` – one-off bash or Go snippets
+- `notes/` – random observations and quick references
 
 ## License
 
-MIT (unless otherwise noted).
+MIT
